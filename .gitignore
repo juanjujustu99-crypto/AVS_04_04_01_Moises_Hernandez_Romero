@@ -1,0 +1,14 @@
+# Fotografias personales de los usuarios
+/uploads/perfiles/*
+!/uploads/perfiles/.gitkeep
+
+# Archivos de configuracion privada
+.env
+.env.*
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuraciones locales del editor
+.vscode/
