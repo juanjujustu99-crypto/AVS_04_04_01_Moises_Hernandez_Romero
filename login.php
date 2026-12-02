@@ -155,7 +155,7 @@ $token = obtenerTokenCSRF();
                         type="email"
                         id="correo"
                         name="correo"
-                        maxlength="254S"
+                        maxlength="254"
                         placeholder="usuario@correo.com"
                         value="<?= htmlspecialchars($_POST['correo'] ?? '', ENT_QUOTES, 'UTF-8') ?>"
                         required
