@@ -251,7 +251,7 @@ $vista = $accion;
         </section>
 
         <footer class="footer">
-            <p>AVS_03_04_01 | Sistema de gestion de productos</p>
+            <p>AVS.04.04.01 | Sistema de gestion de productos</p>
             <p>Desarrollado con PHP, MySQL, HTML y CSS</p>
         </footer>
 

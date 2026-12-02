@@ -2,7 +2,8 @@
 /uploads/perfiles/*
 !/uploads/perfiles/.gitkeep
 
-# Archivos de configuracion privada
+# Credenciales privadas
+/config/credenciales.php
 .env
 .env.*
 
@@ -10,5 +11,5 @@
 *.log
 *.tmp
 
-# Configuraciones locales del editor
+# Configuraciones locales
 .vscode/

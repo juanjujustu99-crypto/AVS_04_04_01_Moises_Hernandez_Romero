@@ -22,6 +22,8 @@ $modelo = new Usuario($conexion);
 $controlador = new LoginController($modelo);
 
 $error = '';
+$mensajeRegistro = $_SESSION['mensaje_registro'] ?? '';
+unset($_SESSION['mensaje_registro']);
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
@@ -65,11 +67,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
                 error_log($e->getMessage());
                 $error = 'No fue posible completar el inicio de sesion.';
+                
 
             }
         }
+        
     }
+    
 }
+
 
 $token = obtenerTokenCSRF();
 
@@ -115,6 +121,17 @@ $token = obtenerTokenCSRF();
                 <div class="alert error">
                     <?= htmlspecialchars($error, ENT_QUOTES, 'UTF-8') ?>
                 </div>
+                <?php if ($mensajeRegistro !== ''): ?>
+
+    <div class="alert success">
+        <?= htmlspecialchars(
+            $mensajeRegistro,
+            ENT_QUOTES,
+            'UTF-8'
+        ) ?>
+    </div>
+
+<?php endif; ?>
 
             <?php endif; ?>
 
@@ -158,9 +175,12 @@ $token = obtenerTokenCSRF();
 
             </form>
 
-            <p class="login-footer">
-                AVS_03_06_01 | Sistema de gestion de productos
-            </p>
+           <p class="login-footer">
+    ¿No tienes una cuenta?
+    <a href="registro.php">Crear cuenta</a>
+    <br>
+    AVS.04.04.01 | Sistema de gestion de productos
+</p>
 
         </section>
 

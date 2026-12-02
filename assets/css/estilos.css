@@ -748,3 +748,16 @@ tbody tr:hover {
         display: none;
     }
 }
+/* =====================================
+   REGISTRO DE USUARIOS
+===================================== */
+
+.login-footer a {
+    color: var(--accent);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}
